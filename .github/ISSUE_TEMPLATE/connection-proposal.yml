@@ -1,0 +1,27 @@
+name: Connection proposal
+description: Suggest an app 4Pi should be able to bring in
+title: "Connection: "
+labels: ["proposal"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Which app or service?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What would it capture?
+      description: Messages, files, posts, contacts... Only what's needed.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would people want it in 4Pi?
+  - type: dropdown
+    id: build
+    attributes:
+      label: Would you build it?
+      options: ["Yes", "Maybe", "No, just asking"]
