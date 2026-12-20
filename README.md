@@ -24,4 +24,5 @@ which can capture text, images and video from one site for the person to keep.
 
 ## Licence
 
-The text in this repository is under [CC BY 4.0](LICENSE). 4Pi itself is not open source.
+The text in this repository is under [CC BY 4.0](LICENSE), and the proposal form in
+`.github` is under the [Apache License 2.0](LICENSE-APACHE). 4Pi itself is not open source.
